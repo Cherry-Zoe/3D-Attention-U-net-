@@ -1,0 +1,127 @@
+日志保存位置: train_log_20260809_174115.txt
+当前设备: cuda
+GPU: NVIDIA GeForce RTX 5060 Laptop GPU
+总病例数: 50
+训练病例数: 40
+验证病例数: 10
+病例数量：50，模式：train
+病例数量：50，模式：val
+训练集实际迭代数（每轮）: 200
+验证集实际迭代数（每轮）: 10
+验证集 DataLoader 长度: 10
+发现旧权重文件，尝试加载编码器部分...
+  加载层: inc.conv.0.weight
+  加载层: inc.conv.0.bias
+  加载层: inc.conv.1.weight
+  加载层: inc.conv.1.bias
+  加载层: inc.conv.1.running_mean
+  加载层: inc.conv.1.running_var
+  加载层: inc.conv.1.num_batches_tracked
+  加载层: inc.conv.3.weight
+  加载层: inc.conv.3.bias
+  加载层: inc.conv.4.weight
+  加载层: inc.conv.4.bias
+  加载层: inc.conv.4.running_mean
+  加载层: inc.conv.4.running_var
+  加载层: inc.conv.4.num_batches_tracked
+  加载层: down1.down.1.conv.0.weight
+  加载层: down1.down.1.conv.0.bias
+  加载层: down1.down.1.conv.1.weight
+  加载层: down1.down.1.conv.1.bias
+  加载层: down1.down.1.conv.1.running_mean
+  加载层: down1.down.1.conv.1.running_var
+  加载层: down1.down.1.conv.1.num_batches_tracked
+  加载层: down1.down.1.conv.3.weight
+  加载层: down1.down.1.conv.3.bias
+  加载层: down1.down.1.conv.4.weight
+  加载层: down1.down.1.conv.4.bias
+  加载层: down1.down.1.conv.4.running_mean
+  加载层: down1.down.1.conv.4.running_var
+  加载层: down1.down.1.conv.4.num_batches_tracked
+  加载层: down2.down.1.conv.0.weight
+  加载层: down2.down.1.conv.0.bias
+  加载层: down2.down.1.conv.1.weight
+  加载层: down2.down.1.conv.1.bias
+  加载层: down2.down.1.conv.1.running_mean
+  加载层: down2.down.1.conv.1.running_var
+  加载层: down2.down.1.conv.1.num_batches_tracked
+  加载层: down2.down.1.conv.3.weight
+  加载层: down2.down.1.conv.3.bias
+  加载层: down2.down.1.conv.4.weight
+  加载层: down2.down.1.conv.4.bias
+  加载层: down2.down.1.conv.4.running_mean
+  加载层: down2.down.1.conv.4.running_var
+  加载层: down2.down.1.conv.4.num_batches_tracked
+  加载层: down3.down.1.conv.0.weight
+  加载层: down3.down.1.conv.0.bias
+  加载层: down3.down.1.conv.1.weight
+  加载层: down3.down.1.conv.1.bias
+  加载层: down3.down.1.conv.1.running_mean
+  加载层: down3.down.1.conv.1.running_var
+  加载层: down3.down.1.conv.1.num_batches_tracked
+  加载层: down3.down.1.conv.3.weight
+  加载层: down3.down.1.conv.3.bias
+  加载层: down3.down.1.conv.4.weight
+  加载层: down3.down.1.conv.4.bias
+  加载层: down3.down.1.conv.4.running_mean
+  加载层: down3.down.1.conv.4.running_var
+  加载层: down3.down.1.conv.4.num_batches_tracked
+成功加载 56 个编码器层，解码器和注意力门将随机初始化
+Epoch:1 Train Loss:0.5137 Val Loss:0.5311 Dice:0.6249
+保存最佳模型 Dice=0.6249
+Epoch:2 Train Loss:0.4716 Val Loss:0.5104 Dice:0.5992
+Epoch:3 Train Loss:0.4432 Val Loss:0.4948 Dice:0.6200
+Epoch:4 Train Loss:0.4127 Val Loss:0.4686 Dice:0.6097
+Epoch:5 Train Loss:0.3809 Val Loss:0.4375 Dice:0.6667
+保存最佳模型 Dice=0.6667
+Epoch:6 Train Loss:0.3479 Val Loss:0.4210 Dice:0.5847
+Epoch:7 Train Loss:0.3132 Val Loss:0.3984 Dice:0.5927
+Epoch:8 Train Loss:0.2773 Val Loss:0.3664 Dice:0.6097
+Epoch:9 Train Loss:0.2423 Val Loss:0.3415 Dice:0.6065
+Epoch:10 Train Loss:0.2079 Val Loss:0.3082 Dice:0.6381
+Epoch:11 Train Loss:0.1755 Val Loss:0.2805 Dice:0.6586
+Epoch:12 Train Loss:0.1405 Val Loss:0.2688 Dice:0.6266
+Epoch:13 Train Loss:0.1140 Val Loss:0.2551 Dice:0.6267
+Epoch:14 Train Loss:0.0952 Val Loss:0.2339 Dice:0.6525
+Epoch:15 Train Loss:0.0794 Val Loss:0.2285 Dice:0.6467
+Epoch:16 Train Loss:0.0670 Val Loss:0.2089 Dice:0.6738
+保存最佳模型 Dice=0.6738
+Epoch:17 Train Loss:0.0569 Val Loss:0.2297 Dice:0.6131
+Epoch:18 Train Loss:0.0482 Val Loss:0.2268 Dice:0.6051
+Epoch:19 Train Loss:0.0410 Val Loss:0.1960 Dice:0.6648
+Epoch:20 Train Loss:0.0366 Val Loss:0.2011 Dice:0.6467
+Epoch:21 Train Loss:0.0311 Val Loss:0.1918 Dice:0.6622
+Epoch:22 Train Loss:0.0275 Val Loss:0.1833 Dice:0.6752
+保存最佳模型 Dice=0.6752
+Epoch:23 Train Loss:0.0248 Val Loss:0.1773 Dice:0.6843
+保存最佳模型 Dice=0.6843
+Epoch:24 Train Loss:0.0223 Val Loss:0.1846 Dice:0.6662
+Epoch:25 Train Loss:0.0207 Val Loss:0.1760 Dice:0.6800
+Epoch:26 Train Loss:0.0192 Val Loss:0.1810 Dice:0.6676
+Epoch:27 Train Loss:0.0173 Val Loss:0.1869 Dice:0.6577
+Epoch:28 Train Loss:0.0159 Val Loss:0.1741 Dice:0.6799
+Epoch:29 Train Loss:0.0153 Val Loss:0.2153 Dice:0.6034
+Epoch:30 Train Loss:0.0152 Val Loss:0.1946 Dice:0.6352
+Epoch:31 Train Loss:0.0128 Val Loss:0.2176 Dice:0.5870
+Epoch:32 Train Loss:0.0120 Val Loss:0.1878 Dice:0.6496
+Epoch:33 Train Loss:0.0119 Val Loss:0.1781 Dice:0.6672
+Epoch:34 Train Loss:0.0118 Val Loss:0.1648 Dice:0.6908
+保存最佳模型 Dice=0.6908
+Epoch:35 Train Loss:0.0104 Val Loss:0.1990 Dice:0.6256
+Epoch:36 Train Loss:0.0106 Val Loss:0.2101 Dice:0.5984
+Epoch:37 Train Loss:0.0101 Val Loss:0.2164 Dice:0.5860
+Epoch:38 Train Loss:0.0094 Val Loss:0.1717 Dice:0.6765
+Epoch:39 Train Loss:0.0085 Val Loss:0.1789 Dice:0.6625
+Epoch:40 Train Loss:0.0082 Val Loss:0.1817 Dice:0.6554
+Epoch:41 Train Loss:0.0083 Val Loss:0.1735 Dice:0.6716
+Epoch:42 Train Loss:0.0083 Val Loss:0.1722 Dice:0.6742
+Epoch:43 Train Loss:0.0075 Val Loss:0.1584 Dice:0.7001
+保存最佳模型 Dice=0.7001
+Epoch:44 Train Loss:0.0077 Val Loss:0.1709 Dice:0.6768
+Epoch:45 Train Loss:0.0069 Val Loss:0.2088 Dice:0.5986
+Epoch:46 Train Loss:0.0069 Val Loss:0.1764 Dice:0.6662
+Epoch:47 Train Loss:0.0077 Val Loss:0.1720 Dice:0.6749
+Epoch:48 Train Loss:0.0069 Val Loss:0.1989 Dice:0.6188
+Epoch:49 Train Loss:0.0065 Val Loss:0.1670 Dice:0.6839
+Epoch:50 Train Loss:0.0061 Val Loss:0.1721 Dice:0.6724
+训练完成
